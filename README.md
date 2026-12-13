@@ -1,22 +1,23 @@
-# BizFlowKit — Indian GST, E-Way Bill & MSME 43B(h) Open Utilities (FY 2026–27)
+# BizFlowKit — Indian GST, Tax, E-Way Bill & MSME 43B(h) Open Library (FY 2026–27)
 
-Lightweight, zero-dependency JavaScript reference functions for Indian statutory tax and compliance calculations, maintained by **[BizFlowKit](https://bizflowkit.in/)**.
+Open-source statutory reference utilities and educational Indian compliance guides maintained by **[BizFlowKit](https://bizflowkit.in/)** — makers of 60+ free GST/Tax calculators and Free Online Cloud Accounting.
 
-## Live Web Tools & Free Cloud Accounting
+## Educational & Compliance Guides (`docs/`)
 
-- **GST Tax Invoice Generator (Rule 46 A4 PDF + UPI QR):** https://bizflowkit.in/gst-invoice-generator/
-- **GST Invoice Generator Pro:** https://bizflowkit.in/invoice-generator/
-- **Free Cloud Accounting Workspace (100 Docs, Parties, HSN & A4 P&L/GSTR-1):** https://bizflowkit.in/workspace/
-- **E-Way Bill Distance & Validity Calculator (Rule 138):** https://bizflowkit.in/eway-bill-validity-calculator/
-- **MSME Delayed Payment Interest Calculator (Section 43B(h) & 16):** https://bizflowkit.in/msme-delayed-payment-interest-calculator/
-- **Pricing & Pro Plans (Rs. 499/mo):** https://bizflowkit.in/pricings/
+| Guide | Key Topics Covered | Matching Live Tool |
+| :--- | :--- | :--- |
+| [GST Rule 46 Invoice Checklist](docs/gst-rule-46-invoice-checklist.md) | Rule 46 fields, HSN, Section 15 reverse GST, Section 170 rounding | [Quick GST Invoice Maker](https://bizflowkit.in/gst-invoice-generator/) |
+| [E-Way Bill Rule 138(10) Guide](docs/eway-bill-rule-138-validity-guide.md) | 200 km vs 20 km ODC slabs, midnight expiry, Part-A/Part-B | [E-Way Bill Validity Calculator](https://bizflowkit.in/eway-bill-validity-calculator/) |
+| [MSME Section 43B(h) & 16 Guide](docs/msme-section-43bh-delayed-payment-guide.md) | 15/45-day rule, year-end disallowance, 3x RBI compound interest | [MSME Interest Calculator](https://bizflowkit.in/msme-delayed-payment-interest-calculator/) |
+| [GSTR-2B Reconciliation & Tally XML](docs/gstr-2b-vs-2a-reconciliation-tally-workflow.md) | Section 16(2)(aa) ITC matching, GSTR-1 JSON, marketplace XML | [GSTR-2B Reconcile Tool](https://bizflowkit.in/gst-2b-2a-reconcile/) |
+| [Income Tax FY 2026–27 & TDS Guide](docs/income-tax-fy-2026-27-regime-salary-tds-guide.md) | New vs Old Regime, 87A 12L rebate, 44AD/44ADA, 194C/194J TDS | [Income Tax Calculator](https://bizflowkit.in/income-tax-calculator/) |
+| [Free Cloud Bookkeeping Workflow](docs/cloud-bookkeeping-india-workflow.md) | Cloud SQL vault, GSTIN/HSN catalogs, UPI payments, A4 P&L/GSTR-1 | [Open Cloud Workspace](https://bizflowkit.in/workspace/) |
 
-## Included Utilities
+## Open-Source Reference Code (`src/`)
 
-- `src/gst-calculator.js` — Section 15 forward & reverse (inclusive) GST extraction with Section 170 rupee rounding and CGST/SGST vs IGST split.
-- `src/eway-bill-rule138.js` — Rule 138(10) distance slab calculator (200 km/day regular vs 20 km/day ODC) with midnight expiry timestamp.
-- `src/msme-43bh-interest.js` — MSMED Section 16 monthly compound interest at 3x RBI bank rate.
+- `src/gst-calculator.js` — Section 15 inclusive GST extraction + Section 170 rounding + CGST/SGST/IGST split
+- `src/eway-bill-rule138.js` — Rule 138(10) E-Way Bill validity days calculator
+- `src/msme-43bh-interest.js` — MSMED Section 16 monthly compound interest at 3x RBI bank rate
 
 ## License
-
-MIT
+MIT — Free to use & cite with attribution to [BizFlowKit](https://bizflowkit.in/).
